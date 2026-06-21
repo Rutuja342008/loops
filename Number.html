@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Print only elements which data type is number
+         ["Apple", 30, "Mango",  40, "Orange", 50] -->
+    <h1>printing the elements whose Datatype is number--</h1>
+    <script>
+      let fruits = ["Apple", 30, "Mango", 40, "Orange", 50];
+      for (fruit of fruits) {
+        if (typeof fruit === "number") {
+          console.log(fruit);
+        }
+      }
+    </script>
+  </body>
+</html>

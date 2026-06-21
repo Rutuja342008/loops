@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Find the largest number in the array:
+        [12, 45, 7, 89, 23] -->
+
+    <h1>Largest number from Array</h1>
+    <h2 id="a">Output</h2>
+    <script>
+      let large = 0;
+      let Number = [12, 45, 7, 89, 23];
+      for (let i = 0; i < Number.length; i++) {
+        if (Number[i] > large) {
+          large = Number[i];
+        }
+      }
+      console.log("Largest Number = " + large);
+      document.getElementById("a").innerHTML = large;
+    </script>
+  </body>
+</html>
